@@ -212,7 +212,7 @@ function fillJump() {
   for (var i = 1; i <= TOTAL; i++) {
     var option = document.createElement('option');
     option.setAttribute('value', i);
-    if (i == 1) option.innerHTML = '시작 · 화면 설명';
+    if (i == 1) option.innerHTML = '시작';
     else option.innerHTML = (i - 1) + ' / ' + SCREENS.length + ' · ' + esc(SCREENS[i - 2].title);
     jump.appendChild(option);
   }
@@ -236,7 +236,7 @@ function show(number) {
 // 첫 장: 기준 세 가지를 실제 폼 요소로 보여 줍니다. 누를 때마다 저장될 값의 모양을 아래에 적습니다.
 function showIntro() {
   document.getElementById('main').innerHTML =
-    '<section class="sum"><h1>AI 주민센터 화면 설명</h1>' +
+    '<section class="sum">' +
     '<p>뒤에 나오는 화면 9장은 제가 만든 주민센터 직원용 앱의 실제 화면입니다. 요소마다 무엇이 고민이었고 그래서 무엇을 골랐는지를 화면 위에 적어 보았습니다.</p>' +
     '<p>표시마다 앞에 <span class="k">데이터</span> <span class="k">상태</span> <span class="k">목적</span> <span class="k">모양</span> 중 하나를 붙였습니다. 목적은 그 자리에서 무엇을 먼저 알려야 하는지, 모양은 색·글꼴 같은 CSS입니다. 데이터와 상태는 아래에서 직접 눌러 볼 수 있습니다. 뒤에 나오는 화면에서도 입력 칸 몇 군데는 직접 눌러 볼 수 있게 해 두었습니다.</p>' +
 
